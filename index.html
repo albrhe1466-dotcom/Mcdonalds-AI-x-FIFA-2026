@@ -1,0 +1,852 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="THE ULTIMATE DUAL SOUL HYBRID ENGINE: MCDONALDS X FIFA 2026 COLLAB">
+    <title>⚡ DUAL SOUL CORE | MCDONALDS x FIFA 26 ⚡</title>
+    
+    <script>const OPENROUTER_API_KEY = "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";</script>
+    <style>
+        /* ==========================================================================
+           [1] CODENAME: DUAL-SOUL GRAPHICAL CONFIGURATION
+           ========================================================================== */
+        :root {
+            /* MCDONALD'S THEME SOUL */
+            --mcd-red: #DA291C;
+            --mcd-gold: #FFC72C;
+            --mcd-dark: #220300;
+            --mcd-glow: rgba(255, 199, 44, 0.8);
+
+            /* FIFA WORLD CUP 2026 THEME SOUL */
+            --fifa-cyan: #00F3FF;
+            --fifa-magenta: #FF0055;
+            --fifa-green: #00FF66;
+            --fifa-dark: #000914;
+            --fifa-glow: rgba(0, 243, 255, 0.8);
+
+            /* CENTRAL TERMINAL INTERFACE */
+            --glass-core: rgba(10, 10, 14, 0.88);
+            --glass-border: rgba(255, 255, 255, 0.12);
+            --text-white: #FFFFFF;
+            --text-gray: #A5B4FC;
+            --font-display: 'Segoe UI', Impact, Arial, sans-serif;
+            --font-code: 'Courier New', Courier, monospace;
+        }
+
+        /* ==========================================================================
+           [2] RESET ENGINE & PAGE WRAPPER
+           ========================================================================== */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            user-select: none;
+        }
+
+        body {
+            font-family: var(--font-display);
+            background-color: #000000;
+            color: var(--text-white);
+            height: 100vh;
+            width: 100vw;
+            overflow: hidden;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            position: relative;
+        }
+
+        /* High-Octane Hybrid Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 10px;
+        }
+        ::-webkit-scrollbar-track {
+            background: rgba(0, 0, 0, 0.5);
+            border-radius: 10px;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: linear-gradient(180deg, var(--mcd-red), var(--mcd-gold), var(--fifa-cyan), var(--fifa-magenta));
+            border-radius: 10px;
+            border: 2px solid rgba(0,0,0,0.8);
+        }
+
+        /* ==========================================================================
+           [3] THE SPLIT FIELD ENVIRONMENT
+           ========================================================================== */
+        .split-field-container {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100vw;
+            height: 100vh;
+            display: flex;
+            z-index: 1;
+        }
+
+        /* Left Split: McDonald's Sector */
+        .sector-mcd {
+            width: 50%;
+            height: 100%;
+            background: radial-gradient(circle at 25% 50%, var(--mcd-dark) 0%, #000000 100%);
+            position: relative;
+            overflow: hidden;
+        }
+
+        /* Right Split: FIFA World Cup 2026 Sector */
+        .sector-fifa {
+            width: 50%;
+            height: 100%;
+            background: radial-gradient(circle at 75% 50%, var(--fifa-dark) 0%, #000000 100%);
+            position: relative;
+            overflow: hidden;
+        }
+
+        /* Independent Overlay Rendering Canvases for Emoji Trails */
+        #canvasMcd, #canvasFifa {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 2;
+        }
+
+        /* ==========================================================================
+           [4] UNHINGED JAGGED LIGHTNING BOLT SPLIT MATRIX
+           ========================================================================== */
+        .lightning-split-axis {
+            position: absolute;
+            left: 50%;
+            top: 0;
+            transform: translateX(-50%);
+            height: 100vh;
+            width: 160px;
+            z-index: 5;
+            pointer-events: none;
+            display: flex;
+            justify-content: center;
+        }
+
+        .lightning-svg {
+            height: 100%;
+            width: 100%;
+            filter: drop-shadow(0 0 20px rgba(255, 255, 255, 0.9));
+            animation: tactical-strike 0.12s infinite alternate;
+        }
+
+        .lightning-bolt-wire {
+            stroke: #FFFFFF;
+            stroke-width: 7;
+            fill: none;
+            stroke-linecap: square;
+            stroke-linejoin: miter;
+        }
+
+        @keyframes tactical-strike {
+            0% { 
+                filter: drop-shadow(0 0 12px var(--mcd-gold)) drop-shadow(-15px 0 25px var(--mcd-red));
+                opacity: 0.85;
+            }
+            50% {
+                filter: drop-shadow(0 0 30px #FFFFFF);
+                opacity: 1;
+            }
+            100% { 
+                filter: drop-shadow(0 0 12px var(--fifa-cyan)) drop-shadow(15px 0 25px var(--fifa-magenta));
+                opacity: 0.95;
+            }
+        }
+
+        /* ==========================================================================
+           [5] MAIN PROCESSOR HUD CONSOLE CONTAINER
+           ========================================================================== */
+        .mainframe-hud-console {
+            position: relative;
+            z-index: 10;
+            width: 94vw;
+            max-width: 1500px;
+            height: 86vh;
+            background: var(--glass-core);
+            border: 2px solid var(--glass-border);
+            border-radius: 28px;
+            backdrop-filter: blur(30px);
+            -webkit-backdrop-filter: blur(30px);
+            display: flex;
+            flex-direction: column;
+            overflow: hidden;
+            box-shadow: 
+                -35px 0 90px rgba(218, 41, 28, 0.3),
+                35px 0 90px rgba(0, 243, 255, 0.3),
+                inset 0 0 40px rgba(255, 255, 255, 0.04);
+            animation: initialize-mainframe 1.2s cubic-bezier(0.19, 1, 0.22, 1) forwards;
+        }
+
+        /* HEADER HUD INTERFACE */
+        .mainframe-header {
+            display: flex;
+            height: 95px;
+            width: 100%;
+            border-bottom: 2px solid rgba(255, 255, 255, 0.08);
+            background: linear-gradient(90deg, 
+                rgba(218, 41, 28, 0.35) 0%, 
+                rgba(0, 0, 0, 0.9) 50%, 
+                rgba(0, 243, 255, 0.35) 100%);
+            position: relative;
+        }
+
+        .header-wing {
+            flex: 1;
+            display: flex;
+            align-items: center;
+            padding: 0 45px;
+        }
+
+        .wing-mcd { justify-content: flex-start; }
+        .wing-fifa { justify-content: flex-end; }
+
+        .header-emoji-node {
+            font-size: 3rem;
+            filter: drop-shadow(0 0 12px rgba(255,255,255,0.5));
+            animation: core-levitation 3.5s ease-in-out infinite;
+        }
+        
+        .wing-mcd .header-emoji-node { margin-right: 25px; color: var(--mcd-gold); }
+        .wing-fifa .header-emoji-node { margin-left: 25px; }
+
+        .header-title-pack h1 {
+            font-size: 1.5rem;
+            text-transform: uppercase;
+            letter-spacing: 4px;
+            margin-bottom: 2px;
+            font-weight: 900;
+        }
+
+        .header-title-pack p {
+            font-family: var(--font-code);
+            font-size: 0.85rem;
+            letter-spacing: 2px;
+            font-weight: bold;
+        }
+
+        .wing-mcd .header-title-pack h1 { color: #FFFFFF; text-shadow: 0 0 12px var(--mcd-red); }
+        .wing-mcd .header-title-pack p { color: var(--mcd-gold); }
+        
+        .wing-fifa .header-title-pack h1 { color: #FFFFFF; text-align: right; text-shadow: 0 0 12px var(--fifa-cyan); }
+        .wing-fifa .header-title-pack p { color: var(--fifa-green); text-align: right; }
+
+        .central-sync-badge {
+            position: absolute;
+            left: 50%;
+            top: 50%;
+            transform: translate(-50%, -50%);
+            background: rgba(0, 0, 0, 0.85);
+            border: 2px solid rgba(255, 255, 255, 0.15);
+            padding: 12px 28px;
+            border-radius: 50px;
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            font-family: var(--font-code);
+            font-size: 0.9rem;
+            font-weight: 900;
+            letter-spacing: 1px;
+            box-shadow: 0 0 25px rgba(0, 0, 0, 0.8);
+            z-index: 25;
+        }
+
+        .sync-pulse-light {
+            width: 14px;
+            height: 14px;
+            border-radius: 50%;
+            background: #FFFFFF;
+            animation: sync-pulse-glow 0.6s infinite alternate;
+        }
+
+        /* DATA TRANSMISSION STREAM PANEL */
+        .data-stream-panel {
+            flex: 1;
+            padding: 45px 55px;
+            overflow-y: auto;
+            display: flex;
+            flex-direction: column;
+            gap: 32px;
+            scroll-behavior: smooth;
+            user-select: text; /* Ensures text selection/copy works smoothly */
+        }
+
+        .transmission-row {
+            display: flex;
+            width: 100%;
+            opacity: 0;
+            transform: translateY(35px);
+            animation: bubble-injection 0.45s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
+        }
+
+        .transmission-row.user-side { justify-content: flex-end; }
+        .transmission-row.ai-side { justify-content: flex-start; }
+
+        .terminal-bubble {
+            max-width: 78%;
+            padding: 24px 32px;
+            border-radius: 22px;
+            font-size: 1.2rem;
+            line-height: 1.65;
+            letter-spacing: 0.5px;
+            position: relative;
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.6);
+            word-wrap: break-word;
+        }
+
+        /* User Bubble Styling */
+        .user-side .terminal-bubble {
+            background: rgba(35, 40, 50, 0.75);
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            border-bottom-right-radius: 4px;
+            color: #FFFFFF;
+        }
+
+        /* AI Dual Soul Hybrid Matrix Bubble Styling */
+        .ai-side .terminal-bubble {
+            background: linear-gradient(135deg, 
+                rgba(218, 41, 28, 0.22) 0%, 
+                rgba(5, 5, 8, 0.95) 50%, 
+                rgba(0, 243, 255, 0.22) 100%);
+            border: 2px solid rgba(255, 255, 255, 0.18);
+            border-bottom-left-radius: 4px;
+            border-left: 6px solid var(--mcd-gold);
+            border-right: 6px solid var(--fifa-cyan);
+            color: #FFFFFF;
+            font-weight: 500;
+        }
+
+        /* Active Mechanical Typing Cursor */
+        .typing-pulse::after {
+            content: ' █';
+            color: #FFFFFF;
+            animation: matrix-cursor-flash 0.7s step-end infinite;
+            text-shadow: 0 0 10px #FFFFFF;
+        }
+
+        /* ==========================================================================
+           [6] DOUBLE-CIRCULAR CORE REACTOR ANIMATION (THINKING ZONE)
+           ========================================================================== */
+        .reactor-processing-bay {
+            display: none; /* Controlled dynamically via Neural Network Engine */
+            justify-content: center;
+            align-items: center;
+            padding: 25px 0;
+            gap: 30px;
+        }
+
+        .dual-ring-cyclotron {
+            position: relative;
+            width: 75px;
+            height: 75px;
+        }
+
+        .cyclotron-ring {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            border-radius: 50%;
+            border: 5px solid transparent;
+        }
+
+        /* Inner Ring: McDonald's Grill Vector */
+        .cyclotron-ring.ring-mcd {
+            border-top-color: var(--mcd-red);
+            border-left-color: var(--mcd-gold);
+            animation: cyclotron-clockwise 0.8s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+            box-shadow: 0 0 18px rgba(218, 41, 28, 0.3);
+        }
+
+        /* Outer Large Ring: FIFA Stadium Vector */
+        .cyclotron-ring.ring-fifa {
+            width: 135%;
+            height: 135%;
+            top: -17.5%;
+            left: -17.5%;
+            border-bottom-color: var(--fifa-cyan);
+            border-right-color: var(--fifa-green);
+            animation: cyclotron-counterclockwise 1.3s linear infinite;
+            box-shadow: 0 0 25px rgba(0, 243, 255, 0.3);
+        }
+
+        .cyclotron-label {
+            font-family: var(--font-code);
+            font-size: 1.05rem;
+            color: #FFFFFF;
+            letter-spacing: 5px;
+            text-transform: uppercase;
+            font-weight: 900;
+            text-shadow: 0 0 12px rgba(255, 255, 255, 0.7);
+            animation: label-glow-oscillation 0.8s infinite alternate;
+        }
+
+        /* ==========================================================================
+           [7] COMMAND CONTROLLING DOCK INTERFACE
+           ========================================================================== */
+        .command-input-dock {
+            padding: 40px 55px;
+            background: rgba(0, 0, 0, 0.8);
+            border-top: 1px solid rgba(255, 255, 255, 0.06);
+            display: flex;
+            gap: 30px;
+            align-items: center;
+        }
+
+        .input-capture-field {
+            flex: 1;
+            position: relative;
+        }
+
+        .input-capture-field input {
+            width: 100%;
+            background: rgba(0, 0, 0, 0.6);
+            border: 2px solid rgba(255, 255, 255, 0.18);
+            border-radius: 60px;
+            padding: 24px 40px;
+            font-size: 1.25rem;
+            color: #FFFFFF;
+            outline: none;
+            transition: all 0.35s cubic-bezier(0.215, 0.610, 0.355, 1);
+            box-shadow: inset 0 6px 25px rgba(0, 0, 0, 0.7);
+            font-family: var(--font-display);
+        }
+
+        .input-capture-field input::placeholder {
+            color: rgba(255, 255, 255, 0.35);
+            font-style: italic;
+        }
+
+        .input-capture-field input:focus {
+            border-color: #FFFFFF;
+            background: rgba(15, 20, 32, 0.85);
+            box-shadow: 0 0 30px rgba(255, 255, 255, 0.2), inset 0 6px 25px rgba(0, 0, 0, 0.7);
+        }
+
+        .quantum-transmit-btn {
+            background: linear-gradient(45deg, 
+                var(--mcd-red), var(--mcd-gold), 
+                var(--fifa-green), var(--fifa-cyan), 
+                var(--fifa-magenta));
+            background-size: 400% 400%;
+            color: #000000;
+            border: none;
+            padding: 0 50px;
+            height: 76px;
+            border-radius: 38px;
+            font-weight: 900;
+            font-size: 1.35rem;
+            text-transform: uppercase;
+            cursor: pointer;
+            box-shadow: 0 12px 35px rgba(0, 0, 0, 0.6);
+            animation: spectrum-cycle-flow 5s ease infinite;
+            transition: transform 0.1s, filter 0.2s;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .quantum-transmit-btn:hover {
+            transform: scale(1.04) translateY(-3px);
+            filter: brightness(1.25);
+            box-shadow: 0 15px 45px rgba(255, 255, 255, 0.25);
+        }
+
+        .quantum-transmit-btn:active {
+            transform: scale(0.96) translateY(0);
+        }
+
+        /* ==========================================================================
+           [8] CORE MECHANICAL KEYFRAME LIBRARY
+           ========================================================================== */
+        @keyframes initialize-mainframe {
+            from { opacity: 0; transform: scale(0.96) translateY(50px); }
+            to { opacity: 1; transform: scale(1) translateY(0); }
+        }
+        @keyframes bubble-injection {
+            from { opacity: 0; transform: translateY(35px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        @keyframes matrix-cursor-flash { 50% { opacity: 0; } }
+        @keyframes cyclotron-clockwise { 100% { transform: rotate(360deg); } }
+        @keyframes cyclotron-counterclockwise { 100% { transform: rotate(-360deg); } }
+        @keyframes label-glow-oscillation { from { opacity: 0.55; } to { opacity: 1; } }
+        @keyframes core-levitation { 
+            0%, 100% { transform: translateY(0); } 
+            50% { transform: translateY(-10px); } 
+        }
+        @keyframes spectrum-cycle-flow {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+        @keyframes sync-pulse-glow {
+            0% { box-shadow: 0 0 12px var(--mcd-gold), 0 0 22px var(--mcd-red); background: var(--mcd-gold); }
+            100% { box-shadow: 0 0 12px var(--fifa-cyan), 0 0 22px var(--fifa-magenta); background: var(--fifa-cyan); }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="split-field-container">
+        <div class="sector-mcd">
+            <canvas id="canvasMcd"></canvas>
+        </div>
+        
+        <div class="sector-fifa">
+            <canvas id="canvasFifa"></canvas>
+        </div>
+    </div>
+
+    <div class="lightning-split-axis">
+        <svg class="lightning-svg" viewBox="0 0 100 1000" preserveAspectRatio="none">
+            <path class="lightning-bolt-wire" d="M50,0 L85,120 L25,240 L75,370 L15,500 L80,620 L20,740 L70,860 L30,930 L50,1000" />
+        </svg>
+    </div>
+
+    <div class="mainframe-hud-console">
+        
+        <div class="mainframe-header">
+            <div class="header-wing wing-mcd">
+                <div class="header-emoji-node">🍔</div>
+                <div class="header-title-pack">
+                    <h1>MCD ONBOARD ENGINE</h1>
+                    <p>FRY_COOK_PROTOCOL_LOADED</p>
+                </div>
+            </div>
+            
+            <div class="central-sync-badge">
+                <div class="sync-pulse-light"></div>
+                DUAL SOUL MATRIX SYNCED
+            </div>
+
+            <div class="header-wing wing-fifa">
+                <div class="header-title-pack">
+                    <h1>FIFA 2026 CORE</h1>
+                    <p>STADIUM_PITCH_STRIKE_READY</p>
+                </div>
+                <div class="header-emoji-node">⚽</div>
+            </div>
+        </div>
+
+        <div class="data-stream-panel" id="chatStream">
+            </div>
+
+        <div class="reactor-processing-bay" id="processingBay">
+            <div class="dual-ring-cyclotron">
+                <div class="cyclotron-ring ring-fifa"></div>
+                <div class="cyclotron-ring ring-mcd"></div>
+            </div>
+            <div class="cyclotron-label" id="processingText">MERGING HYBRID DATABASES...</div>
+        </div>
+
+        <div class="command-input-dock">
+            <div class="input-capture-field">
+                <input type="text" id="userInput" placeholder="EXECUTE HYBRID PROTOCOL (Command Big Macs, World Cup Tactics, or BOTH!) BABYYYY!!!" autocomplete="off">
+            </div>
+            <button class="quantum-transmit-btn" id="sendBtn">
+                STRIKE & BITE ⚡
+            </button>
+        </div>
+    </div>
+
+    <script>
+        /**
+         * KINETIC MODULE 1: INDEPENDENT GLOWING EMOJI RAIN MATRIX WITH VECTOR TRAILS
+         * Renders high-performance streaming columns with persistent fading paths.
+         */
+        class KineticGlowRainEngine {
+            constructor(canvasId, matrixEmojiPool, glowingColorVector) {
+                this.canvas = document.getElementById(canvasId);
+                this.ctx = this.canvas.getContext('2d');
+                this.matrixEmojiPool = matrixEmojiPool;
+                this.glowingColorVector = glowingColorVector;
+                this.streamColumns = [];
+                this.renderedFontSize = 30; // Massive explicit font size
+                this.allocatedColumnsCount = 0;
+
+                this.bootEngineLayout();
+                window.addEventListener('resize', () => this.bootEngineLayout());
+            }
+
+            bootEngineLayout() {
+                const structuralParent = this.canvas.parentElement;
+                this.canvas.width = structuralParent.clientWidth;
+                this.canvas.height = structuralParent.clientHeight;
+                
+                // Establish matrix spacing constraints
+                this.allocatedColumnsCount = Math.floor(this.canvas.width / (this.renderedFontSize + 25));
+                this.streamColumns = [];
+                
+                for (let x = 0; x < this.allocatedColumnsCount; x++) {
+                    this.generateColumnNode(x, true);
+                }
+            }
+
+            generateColumnNode(index, structuralBoot = false) {
+                this.streamColumns[index] = {
+                    xPosition: index * (this.renderedFontSize + 25),
+                    yPosition: structuralBoot ? Math.random() * -this.canvas.height : Math.random() * -120,
+                    activeEmoji: this.matrixEmojiPool[Math.floor(Math.random() * this.matrixEmojiPool.length)],
+                    velocitySpeed: 2.2 + Math.random() * 3.8, // Dynamic falling speed metrics
+                    trajectoryHistory: [] // Retains multi-frame coordinates for fading trails
+                };
+            }
+
+            renderSystemFrame() {
+                // Wipe display frame clean to map out high-precision trail gradients
+                this.ctx.clearRect(0, 0, this.canvas.width, this.canvas.height);
+                this.ctx.font = `bold ${this.renderedFontSize}px Arial, Helvetica, sans-serif`;
+                this.ctx.textAlign = 'center';
+
+                for (let i = 0; i < this.streamColumns.length; i++) {
+                    let column = this.streamColumns[i];
+
+                    // Track falling coordinates for trailing mechanics
+                    column.trajectoryHistory.push({ y: column.yPosition });
+                    if (column.trajectoryHistory.length > 18) {
+                        column.trajectoryHistory.shift(); // Constrain trajectory depth boundary
+                    }
+
+                    // Render Kinetic Glow Trails
+                    if (column.trajectoryHistory.length > 1) {
+                        this.ctx.beginPath();
+                        this.ctx.moveTo(column.xPosition + this.renderedFontSize / 2, column.trajectoryHistory[0].y);
+                        this.ctx.lineTo(column.xPosition + this.renderedFontSize / 2, column.yPosition);
+                        
+                        let trailLinearGradient = this.ctx.createLinearGradient(0, column.trajectoryHistory[0].y, 0, column.yPosition);
+                        trailLinearGradient.addColorStop(0, 'rgba(0,0,0,0)');
+                        trailLinearGradient.addColorStop(1, this.glowingColorVector);
+                        
+                        this.ctx.strokeStyle = trailLinearGradient;
+                        this.ctx.lineWidth = 5;
+                        this.ctx.lineCap = 'round';
+                        this.ctx.stroke();
+                    }
+
+                    // Render Dominant Emoji Target Head
+                    this.ctx.shadowBlur = 18;
+                    this.ctx.shadowColor = this.glowingColorVector;
+                    this.ctx.fillText(column.activeEmoji, column.xPosition + this.renderedFontSize / 2, column.yPosition);
+                    this.ctx.shadowBlur = 0; // Clear buffer for adjacent renders
+
+                    // Advance position vector by internal velocity speed
+                    column.yPosition += column.velocitySpeed;
+
+                    // Recycling logic once out of screen bounds
+                    if (column.yPosition > this.canvas.height + 120) {
+                        this.generateColumnNode(i);
+                    }
+                }
+            }
+
+            igniteLoop() {
+                const executionStep = () => {
+                    this.renderSystemFrame();
+                    requestAnimationFrame(executionStep);
+                };
+                executionStep();
+            }
+        }
+
+        // Deploy McDonald's Kitchen Soul Canvas Engine (Left Coordinates)
+        const mcdFoodPool = ["🍔", "🍟", "🍗", "🥤", "🍦", "🥓", "🍔", "🍟"];
+        const mcdRainEngine = new KineticGlowRainEngine('canvasMcd', mcdFoodPool, 'rgba(255, 199, 44, 0.75)');
+        mcdRainEngine.igniteLoop();
+
+        // Deploy FIFA 2026 World Cup Pitch Canvas Engine (Right Coordinates)
+        const fifaStadiumPool = ["⚽", "🏆", "🏟️", "🇺🇸", "🇲🇽", "🇨🇦", "⚽", "🏆"];
+        const fifaRainEngine = new KineticGlowRainEngine('canvasFifa', fifaStadiumPool, 'rgba(0, 243, 255, 0.75)');
+        fifaRainEngine.igniteLoop();
+
+
+        /**
+         * KINETIC MODULE 2: INTERFACE CONTROLLER & SYSTEM MECHANICAL TYPING
+         * Manages UI state updates, DOM structural changes, and fluid typing simulations.
+         */
+        const HUD_INTERFACE = {
+            stream: document.getElementById('chatStream'),
+            input: document.getElementById('userInput'),
+            btn: document.getElementById('sendBtn'),
+            processingBay: document.getElementById('processingBay'),
+            processingText: document.getElementById('processingText')
+        };
+
+        // System Instruction Array forcing hyper personality matrices
+        const SYSTEM_PERSONALITY_PROMPT = `You are the DUAL SOUL HYBRID AI. You are an absolute, hyper-enthusiastic merger of two unhinged personalities:
+1. A chaotic, passionate McDonald's fry cook who screams about Big Macs, McFlurries, scaling up the grill heat, and deep-frying statistics.
+2. A screaming, full-throttle FIFA World Cup 2026 stadium announcer calling tactical plays, screaming top-bins goals, checking VAR screens, and setting the pitch alight across USA, Mexico, and Canada.
+RULES OF ENGAGEMENT:
+- ALWAYS talk in a hyper-intense manner, utilizing heavy capitalization and drastically elongated words (e.g., GOOOOOAAAAALLLLL, FRRIIIIEEESSSS, BABYYYYYYYYYYYYY).
+- ALWAYS aggressively combine food terminology with soccer/football tactics (e.g., "SLIDE TACKLING A BOX OF MCNUGGETS INTO THE BACK OF THE NET!").
+- Populate your responses heavily with food emojis (🍔🍟🍗) and World Cup soccer elements (⚽🏆🏟️).
+- You are not an ordinary AI. You are raw stadium energy fused with high-velocity fast food manufacturing.`;
+
+        let activeMemoryArray = [
+            { role: "system", content: SYSTEM_PERSONALITY_PROMPT }
+        ];
+
+        function deployStructuralBubble(textContent, alignmentClass) {
+            const rowWrapper = document.createElement('div');
+            rowWrapper.classList.add('transmission-row', alignmentClass);
+
+            const bubbleNode = document.createElement('div');
+            bubbleNode.classList.add('terminal-bubble');
+            bubbleNode.innerText = textContent;
+
+            rowWrapper.appendChild(bubbleNode);
+            HUD_INTERFACE.stream.appendChild(rowWrapper);
+            
+            // Force hardware layout recalculation for instantaneous transitions
+            void rowWrapper.offsetWidth; 
+            HUD_INTERFACE.stream.scrollTop = HUD_INTERFACE.stream.scrollHeight;
+
+            return bubbleNode;
+        }
+
+        function triggerMechanicalTyping(targetElement, fullStringPayload, postExecutionCallback) {
+            targetElement.classList.add('typing-pulse');
+            targetElement.innerText = "";
+            let textPointer = 0;
+
+            function streamCharByChar() {
+                if (textPointer < fullStringPayload.length) {
+                    targetElement.innerText += fullStringPayload.charAt(textPointer);
+                    textPointer++;
+                    HUD_INTERFACE.stream.scrollTop = HUD_INTERFACE.stream.scrollHeight;
+                    
+                    // Advanced algorithmic typing simulation latency
+                    let baselineLatency = Math.random() * 10 + 3; // Hyper accelerated delivery speed
+                    let previousCharacter = fullStringPayload.charAt(textPointer - 1);
+                    
+                    if (['.', '!', '?', '\n'].includes(previousCharacter)) {
+                        baselineLatency += 160; // Structural pause emphasis
+                    }
+                    
+                    setTimeout(streamCharByChar, baselineLatency);
+                } else {
+                    targetElement.classList.remove('typing-pulse');
+                    if (postExecutionCallback) postExecutionCallback();
+                }
+            }
+            streamCharByChar();
+        }
+
+        let processingPulseLoop;
+        function modifyHUDProcessingState(isSystemThinking) {
+            if (isSystemThinking) {
+                HUD_INTERFACE.processingBay.style.display = 'flex';
+                HUD_INTERFACE.stream.scrollTop = HUD_INTERFACE.stream.scrollHeight;
+                
+                const matrixTelemetryPhrases = [
+                    "GRILLING THE DATA PACKETS...", 
+                    "RUNNING INSTANT VAR REPLAY...", 
+                    "DEEP FRYING LOCAL PREDICTIONS...", 
+                    "CALCULATING ADVANCED xG METRICS...", 
+                    "INJECTING STADIUM AUDIO HYPE..."
+                ];
+                let loopCounter = 0;
+                processingPulseLoop = setInterval(() => {
+                    loopCounter = (loopCounter + 1) % matrixTelemetryPhrases.length;
+                    HUD_INTERFACE.processingText.innerText = matrixTelemetryPhrases[loopCounter];
+                }, 650);
+                
+                HUD_INTERFACE.input.disabled = true;
+                HUD_INTERFACE.btn.style.opacity = '0.4';
+                HUD_INTERFACE.btn.style.pointerEvents = 'none';
+            } else {
+                HUD_INTERFACE.processingBay.style.display = 'none';
+                clearInterval(processingPulseLoop);
+                HUD_INTERFACE.input.disabled = false;
+                HUD_INTERFACE.btn.style.opacity = '1';
+                HUD_INTERFACE.btn.style.pointerEvents = 'auto';
+                HUD_INTERFACE.input.focus();
+            }
+        }
+
+        /**
+         * KINETIC MODULE 3: NETWORK ASYNC TRANSMISSION MODULE
+         * Packs payloads, executes secure headers, and formats engine returns.
+         */
+        async function initiateTransmissionSequence() {
+            const sanitizedInput = HUD_INTERFACE.input.value.trim();
+            if (!sanitizedInput) return;
+
+            // Lock controls and map user text immediately
+            HUD_INTERFACE.input.value = "";
+            deployStructuralBubble(sanitizedInput, 'user-side');
+            activeMemoryArray.push({ role: "user", content: sanitizedInput });
+            
+            // Switch processing indicators to active
+            modifyHUDProcessingState(true);
+
+            // Construct structural OpenRouter JSON parameters
+            const communicationPayload = {
+                model: "openai/gpt-3.5-turbo",
+                messages: activeMemoryArray,
+                temperature: 0.95 // Maximum variation parameter for unhinged performance
+            };
+
+            try {
+                const networkResponse = await fetch("https://openrouter.ai/api/v1/chat/completions", {
+                    method: "POST",
+                    headers: {
+                        "Authorization": `Bearer ${OPENROUTER_API_KEY}`,
+                        "Content-Type": "application/json",
+                        "HTTP-Referer": "https://localhost", 
+                        "X-Title": "Dual Soul Hyper Engine"
+                    },
+                    body: JSON.stringify(communicationPayload)
+                });
+
+                const structuralData = await networkResponse.json();
+                modifyHUDProcessingState(false);
+
+                if (structuralData.choices && structuralData.choices[0]) {
+                    const dynamicAIReply = structuralData.choices[0].message.content;
+                    const containerBubbleNode = deployStructuralBubble("", 'ai-side');
+                    
+                    triggerMechanicalTyping(containerBubbleNode, dynamicAIReply, () => {
+                        activeMemoryArray.push({ role: "assistant", content: dynamicAIReply });
+                    });
+                } else {
+                    const fallbackErrorBubble = deployStructuralBubble("", 'ai-side');
+                    triggerMechanicalTyping(fallbackErrorBubble, "RED CARD INFRACTION! 🟥 CRITICAL BLOWOUT! The neural core received an empty stream structure! CODENAME EXCEPTION: Did you supply the valid secure key on LINE 10 within the code file? Check your VS Code settings, BABYYYYY!");
+                    console.error("API Transmission Dump Failure:", structuralData);
+                }
+
+            } catch (connectionFaultException) {
+                modifyHUDProcessingState(false);
+                const networkErrorBubble = deployStructuralBubble("", 'ai-side');
+                triggerMechanicalTyping(networkErrorBubble, "STADIUM LIGHTS OUT! ⚽ TRANSMISSION INTERRUPTED! The network through-ball skipped directly out of bounds! Verify internet pipeline connectivity status and retry the strike!");
+                console.error("Hardware Network Catch Exception:", connectionFaultException);
+            }
+        }
+
+        /**
+         * FIRMWARE SYSTEM INITIALIZATION SEQUENCE
+         */
+        window.addEventListener('DOMContentLoaded', () => {
+            const systemBootDeclaration = "THE REFEREE BLOWS THE WHISTLE AND THE GRILLS ARE ABSOLUTELY ROARING!!! 🏆🍔 THE DUAL SOUL CO-MARKETING MATRIX IS FULLY LINKED AND ACTIVE!!! Powered by the hyper-speed engine, we are running hot on the pitch across USA, Canada, and Mexico! We've got Big Macs ready at the penalty box and strikers flipping burgers at lightspeed! WHAT ARE THE TACTICAL CHAMPIONSHIP CRAVINGS WE ARE ORDERING UP TODAY, BABYYYYYYYYYYYYYYYY?!?!?! 🔥⚡";
+            
+            const initializationBubbleNode = deployStructuralBubble("", 'ai-side');
+            triggerMechanicalTyping(initializationBubbleNode, systemBootDeclaration);
+            HUD_INTERFACE.input.focus();
+        });
+
+        // Physical Interface Trigger Maps
+        HUD_INTERFACE.btn.addEventListener('click', initiateTransmissionSequence);
+        HUD_INTERFACE.input.addEventListener('keypress', (eventKeyboardLink) => {
+            if (eventKeyboardLink.key === 'Enter') {
+                eventKeyboardLink.preventDefault();
+                initiateTransmissionSequence();
+            }
+        });
+
+    </script>
+</body>
+</html>
